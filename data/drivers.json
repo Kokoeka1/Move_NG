@@ -1,0 +1,861 @@
+{
+  "generated_for": "MoveNG portfolio project (synthetic data)",
+  "drivers": [
+    {
+      "driver_id": "D0001",
+      "full_name": "Yusuf Uche",
+      "joined_date": "2023-05-02",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.9,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-715VT",
+        "year": 2018
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0002",
+      "full_name": "Musa Lawal",
+      "joined_date": "2025-03-13",
+      "home_zone_id": "Z12",
+      "status": "active",
+      "rating_avg": 4.36,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-551HA",
+        "year": 2021
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0003",
+      "full_name": "Ngozi Garba",
+      "joined_date": "2023-03-24",
+      "home_zone_id": "Z02",
+      "status": "active",
+      "rating_avg": 4.74,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-602XL",
+        "year": 2015
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0004",
+      "full_name": "Ibrahim Yusuf",
+      "joined_date": "2024-02-11",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 4.95,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-753CZ",
+        "year": 2017
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0005",
+      "full_name": "Kemi Lawal",
+      "joined_date": "2023-04-02",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 3.96,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-820YU",
+        "year": 2016
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0006",
+      "full_name": "Folake Yusuf",
+      "joined_date": "2023-01-26",
+      "home_zone_id": "Z08",
+      "status": "active",
+      "rating_avg": 4.26,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-667RD",
+        "year": 2018
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0007",
+      "full_name": "Tope Oyelaran",
+      "joined_date": "2024-06-02",
+      "home_zone_id": "Z07",
+      "status": "inactive",
+      "rating_avg": null,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-677RS",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0008",
+      "full_name": "Chinedu Abubakar",
+      "joined_date": "2025-04-04",
+      "home_zone_id": "Z04",
+      "status": "active",
+      "rating_avg": 4.74,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-635XD",
+        "year": 2023
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0009",
+      "full_name": "Hauwa Oyelaran",
+      "joined_date": "2024-09-29",
+      "home_zone_id": "Z03",
+      "status": "active",
+      "rating_avg": 4.06,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-741YQ",
+        "year": 2022
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0010",
+      "full_name": "Kemi Ogunleye",
+      "joined_date": "2024-04-25",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.95,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-918WS",
+        "year": 2023
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0011",
+      "full_name": "Kelechi Adebayo",
+      "joined_date": "2024-05-05",
+      "home_zone_id": "Z04",
+      "status": "active",
+      "rating_avg": 4.11,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-253WV",
+        "year": 2019
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0012",
+      "full_name": "Obinna Oyelaran",
+      "joined_date": "2025-04-02",
+      "home_zone_id": "Z06",
+      "status": "inactive",
+      "rating_avg": 4.1,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-577SR",
+        "year": 2024
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0013",
+      "full_name": "Kemi Bello",
+      "joined_date": "2024-03-20",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 4.85,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-548YY",
+        "year": 2024
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0014",
+      "full_name": "Obinna Ogunleye",
+      "joined_date": "2025-09-12",
+      "home_zone_id": "Z08",
+      "status": "inactive",
+      "rating_avg": 4.01,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-962ZR",
+        "year": 2013
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0015",
+      "full_name": "Ibrahim Oyelaran",
+      "joined_date": "2024-10-26",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 4.66,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-249QA",
+        "year": 2013
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0016",
+      "full_name": "Ayo Abubakar",
+      "joined_date": "2023-01-01",
+      "home_zone_id": "Z09",
+      "status": "inactive",
+      "rating_avg": 3.9,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-353DV",
+        "year": 2012
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0017",
+      "full_name": "Kemi Ogunleye",
+      "joined_date": "2025-02-08",
+      "home_zone_id": "Z11",
+      "status": "active",
+      "rating_avg": 4.21,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-420XU",
+        "year": 2021
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0018",
+      "full_name": "Zainab Musa",
+      "joined_date": "2025-02-26",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.48,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-997YS",
+        "year": 2016
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0019",
+      "full_name": "Hauwa Balogun",
+      "joined_date": "2023-03-28",
+      "home_zone_id": "Z03",
+      "status": "active",
+      "rating_avg": 4.85,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-619PN",
+        "year": 2024
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0020",
+      "full_name": "Obinna Nwosu",
+      "joined_date": "2023-06-02",
+      "home_zone_id": "Z07",
+      "status": "active",
+      "rating_avg": 3.92,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-152MW",
+        "year": 2017
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0021",
+      "full_name": "Chinedu Okafor",
+      "joined_date": "2025-08-14",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.59,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-433DR",
+        "year": 2019
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0022",
+      "full_name": "Tope Balogun",
+      "joined_date": "2024-08-08",
+      "home_zone_id": "Z03",
+      "status": "active",
+      "rating_avg": null,
+      "vehicle": null,
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0023",
+      "full_name": "Tunde Lawal",
+      "joined_date": "2024-11-25",
+      "home_zone_id": "Z07",
+      "status": "active",
+      "rating_avg": 4.54,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-146WT",
+        "year": 2012
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0024",
+      "full_name": "Segun Oyelaran",
+      "joined_date": "2024-04-07",
+      "home_zone_id": "Z12",
+      "status": "active",
+      "rating_avg": 3.82,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-642GS",
+        "year": 2014
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0025",
+      "full_name": "Fatima Ibrahim",
+      "joined_date": "2023-06-14",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 4.28,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-492KF",
+        "year": 2017
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0026",
+      "full_name": "Ibrahim Danjuma",
+      "joined_date": "2023-06-28",
+      "home_zone_id": "Z08",
+      "status": "suspended",
+      "rating_avg": 4.74,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-578FL",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0027",
+      "full_name": "Ayo Eze",
+      "joined_date": "2024-05-08",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": null,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-968GH",
+        "year": 2012
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0028",
+      "full_name": "Tunde Danjuma",
+      "joined_date": "2025-09-03",
+      "home_zone_id": "Z11",
+      "status": "active",
+      "rating_avg": 4.43,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-286AM",
+        "year": 2014
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0029",
+      "full_name": "Kemi Abubakar",
+      "joined_date": "2023-12-27",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.51,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-669UZ",
+        "year": 2015
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0030",
+      "full_name": "Bisi Abubakar",
+      "joined_date": "2024-08-06",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 3.95,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-198PF",
+        "year": 2013
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0031",
+      "full_name": "Aisha Yusuf",
+      "joined_date": "2024-12-01",
+      "home_zone_id": "Z12",
+      "status": "active",
+      "rating_avg": 4.54,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-618LJ",
+        "year": 2021
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0032",
+      "full_name": "Tunde Garba",
+      "joined_date": "2025-05-07",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 4.09,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-521JP",
+        "year": 2012
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0033",
+      "full_name": "Ngozi Sani",
+      "joined_date": "2023-02-28",
+      "home_zone_id": "Z01",
+      "status": "active",
+      "rating_avg": 3.91,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-690ML",
+        "year": 2024
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0034",
+      "full_name": "Tope Okeke",
+      "joined_date": "2024-04-11",
+      "home_zone_id": "Z01",
+      "status": "inactive",
+      "rating_avg": 4.16,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-708QP",
+        "year": 2022
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0035",
+      "full_name": "Ngozi Yusuf",
+      "joined_date": "2025-06-18",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.86,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-398MB",
+        "year": 2023
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0036",
+      "full_name": "Hauwa Okafor",
+      "joined_date": "2025-01-02",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 4.13,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-404PL",
+        "year": 2021
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0037",
+      "full_name": "Chinedu Lawal",
+      "joined_date": "2025-07-13",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 3.86,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-266VD",
+        "year": 2013
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0038",
+      "full_name": "Emeka Uche",
+      "joined_date": "2023-02-08",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 4.92,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-129PU",
+        "year": 2014
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0039",
+      "full_name": "Hauwa Ibrahim",
+      "joined_date": "2023-12-31",
+      "home_zone_id": "Z07",
+      "status": "active",
+      "rating_avg": 4.28,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-893EF",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0040",
+      "full_name": "Kemi Lawal",
+      "joined_date": "2023-01-30",
+      "home_zone_id": "Z07",
+      "status": "inactive",
+      "rating_avg": 4.7,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-123AJ",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0041",
+      "full_name": "Hauwa Ogunleye",
+      "joined_date": "2024-05-05",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 4.52,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-959FT",
+        "year": 2012
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0042",
+      "full_name": "Obinna Ogunleye",
+      "joined_date": "2024-10-27",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 4.67,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-157XA",
+        "year": 2022
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0043",
+      "full_name": "Zainab Bello",
+      "joined_date": "2023-09-06",
+      "home_zone_id": "Z04",
+      "status": "active",
+      "rating_avg": 4.79,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-992NY",
+        "year": 2017
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0044",
+      "full_name": "Amara Lawal",
+      "joined_date": "2025-08-31",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": null,
+      "vehicle": null,
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0045",
+      "full_name": "Zainab Abubakar",
+      "joined_date": "2025-04-10",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 4.52,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-596AM",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0046",
+      "full_name": "Hauwa Bello",
+      "joined_date": "2024-12-20",
+      "home_zone_id": "Z11",
+      "status": "active",
+      "rating_avg": 4.14,
+      "vehicle": null,
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0047",
+      "full_name": "Ngozi Okafor",
+      "joined_date": "2025-01-27",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.78,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-414UB",
+        "year": 2018
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0048",
+      "full_name": "Kemi Uche",
+      "joined_date": "2024-01-25",
+      "home_zone_id": "Z11",
+      "status": "active",
+      "rating_avg": 4.91,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-187EZ",
+        "year": 2018
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0049",
+      "full_name": "Kemi Ogunleye",
+      "joined_date": "2023-12-08",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 4.48,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-266KK",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0050",
+      "full_name": "Folake Musa",
+      "joined_date": "2023-10-20",
+      "home_zone_id": "Z07",
+      "status": " Active ",
+      "rating_avg": 4.66,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-967VW",
+        "year": 2019
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0051",
+      "full_name": "Hauwa Yusuf",
+      "joined_date": "2025-08-19",
+      "home_zone_id": "Z09",
+      "status": "active",
+      "rating_avg": 4.39,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-422TE",
+        "year": 2014
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0052",
+      "full_name": "Ngozi Uche",
+      "joined_date": "2023-01-30",
+      "home_zone_id": "Z11",
+      "status": "inactive",
+      "rating_avg": 4.54,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-962MC",
+        "year": 2017
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0053",
+      "full_name": "Segun Lawal",
+      "joined_date": "2023-11-06",
+      "home_zone_id": "Z03",
+      "status": "active",
+      "rating_avg": 4.09,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-434RD",
+        "year": 2023
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0054",
+      "full_name": "Kelechi Ogunleye",
+      "joined_date": "2023-03-16",
+      "home_zone_id": "Z10",
+      "status": "active",
+      "rating_avg": 3.94,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-610DT",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0055",
+      "full_name": "Folake Danjuma",
+      "joined_date": "2023-09-10",
+      "home_zone_id": "Z10",
+      "status": "active",
+      "rating_avg": 3.88,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-927RK",
+        "year": 2016
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0056",
+      "full_name": "Amara Balogun",
+      "joined_date": "2025-02-10",
+      "home_zone_id": "Z06",
+      "status": "active",
+      "rating_avg": 4.45,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-841XR",
+        "year": 2018
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0057",
+      "full_name": "Fatima Nwosu",
+      "joined_date": "2023-11-18",
+      "home_zone_id": "Z08",
+      "status": "active",
+      "rating_avg": 4.59,
+      "vehicle": {
+        "type": "suv",
+        "plate": "LAG-877MP",
+        "year": 2024
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0058",
+      "full_name": "Kelechi Nwosu",
+      "joined_date": "2024-08-27",
+      "home_zone_id": "Z03",
+      "status": "active",
+      "rating_avg": 4.45,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-230PJ",
+        "year": 2017
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0059",
+      "full_name": "Ngozi Okonkwo",
+      "joined_date": "2025-05-05",
+      "home_zone_id": "Z05",
+      "status": "active",
+      "rating_avg": 4.31,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-658WJ",
+        "year": 2015
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0060",
+      "full_name": "Emeka Lawal",
+      "joined_date": "2023-12-06",
+      "home_zone_id": "Z02",
+      "status": " Active ",
+      "rating_avg": 4.46,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-510NA",
+        "year": 2020
+      },
+      "updated_at": "2026-09-01T09:00:00"
+    },
+    {
+      "driver_id": "D0032",
+      "full_name": "Tunde Garba",
+      "joined_date": "2025-05-07",
+      "home_zone_id": "Z06",
+      "status": "suspended",
+      "rating_avg": 4.09,
+      "vehicle": {
+        "type": "sedan",
+        "plate": "LAG-521JP",
+        "year": 2012
+      },
+      "updated_at": "2026-10-05T14:30:00"
+    },
+    {
+      "driver_id": "D0059",
+      "full_name": "Ngozi Okonkwo",
+      "joined_date": "2025-05-05",
+      "home_zone_id": "Z05",
+      "status": "suspended",
+      "rating_avg": 4.31,
+      "vehicle": {
+        "type": "hatchback",
+        "plate": "LAG-658WJ",
+        "year": 2015
+      },
+      "updated_at": "2026-10-05T14:30:00"
+    }
+  ]
+}

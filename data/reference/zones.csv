@@ -1,0 +1,13 @@
+zone_id,zone_name,area_type,latitude,longitude
+Z01,Ikeja,business,6.6018,3.3515
+Z02,Yaba,mixed,6.5095,3.3711
+Z03,Surulere,residential,6.501,3.3569
+Z04,Victoria Island,business,6.4281,3.4219
+Z05,Ikoyi,business,6.4549,3.4246
+Z06,Lekki Phase 1,residential,6.4478,3.4723
+Z07,Ajah,residential,6.4698,3.5852
+Z08,Maryland,mixed,6.5666,3.3646
+Z09,Oshodi,transport hub,6.557,3.349
+Z10,Apapa,port,6.4489,3.359
+Z11,Ikorodu,residential,6.6194,3.5105
+Z12,Festac,residential,6.4667,3.2833
